@@ -20,7 +20,7 @@ import WhatsAppCTA from "@/components/whatsapp-cta"
 import styles from "./page.module.css"
 
 const whatsappUrl =
-  "https://wa.me/5491156578922?text=Hola%20Flor%2C%20llegu%C3%A9%20desde%20la%20web%20y%20quiero%20ordenar%20la%20atenci%C3%B3n%20de%20mi%20negocio."
+  "https://wa.me/5491178180837?text=Hola%20Flor%2C%20llegu%C3%A9%20desde%20la%20web%20y%20quiero%20ordenar%20la%20atenci%C3%B3n%20de%20mi%20negocio."
 
 const demoVideo = "/demo-atencion-ordenada.mp4"
 const hasDemoVideo = fs.existsSync(path.join(process.cwd(), "public", demoVideo))
