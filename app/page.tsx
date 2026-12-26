@@ -3,7 +3,7 @@ import WhatsAppCTA from "@/components/whatsapp-cta"
 import styles from "./home.module.css"
 
 const whatsappUrl =
-  "https://wa.me/5491156578922?text=Hola%20Flor%2C%20llegu%C3%A9%20desde%20la%20web%20y%20quiero%20la%20medici%C3%B3n%20gratis%20de%20mi%20negocio."
+  "https://wa.me/5491178180837?text=Hola%20Flor%2C%20llegu%C3%A9%20desde%20la%20web%20y%20quiero%20la%20medici%C3%B3n%20gratis%20de%20mi%20negocio."
 
 const services = [
   {
