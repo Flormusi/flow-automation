@@ -17,7 +17,7 @@ import WhatsAppCTA from "@/components/whatsapp-cta"
 import styles from "./page.module.css"
 
 const whatsappUrl =
-  "https://wa.me/5491156578922?text=Hola%20Flor%2C%20llegu%C3%A9%20desde%20la%20web%20de%20Flow%20Automation%20y%20quiero%20conversar%20sobre%20una%20posible%20colaboraci%C3%B3n%20t%C3%A9cnica%20con%20mi%20agencia."
+  "https://wa.me/5491178180837?text=Hola%20Flor%2C%20llegu%C3%A9%20desde%20la%20web%20de%20Flow%20Automation%20y%20quiero%20conversar%20sobre%20una%20posible%20colaboraci%C3%B3n%20t%C3%A9cnica%20con%20mi%20agencia."
 
 export const metadata: Metadata = {
   title: "Implementación técnica para agencias",
