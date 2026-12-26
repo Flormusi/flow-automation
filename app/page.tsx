@@ -43,7 +43,7 @@ const packs = [
   },
   {
     number: "Alto volumen",
-    title: "Salones y equipos de venta",
+    title: "Salones de eventos y equipos de venta",
     description: "Más de 50 consultas por semana o distintos tipos de cliente. Respuestas según fecha, paquete o tipo de consulta, y aviso solo cuando alguien quiere cerrar.",
     price: "desde $740.000",
     fit: "Mantenimiento opcional desde $99.000 por mes.",
